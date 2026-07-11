@@ -1,0 +1,12 @@
+{
+
+    "token": "RENDER_ENV",
+
+    "ipAddress": "CatalystSMP.net",
+    "port": "25565",
+    "playersChannel": "9802980280282",
+    "statusChannel": "3809390383",
+    "updateInterval": "60",
+
+    "prefix": "!"
+}
